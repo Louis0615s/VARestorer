@@ -10,8 +10,8 @@ checkpoint_type='torch'
 infinity_model_path=weights/varestorer.pth
 vae_type=32
 vae_path=weights/infinity_vae_d32reg.pth
-input_path=assets/inputs/dog.png
-output_path=dog.png
+input_path=assets/inputs/LR.png
+output_path=LR.png
 
 cfg=1
 tau=1
@@ -28,6 +28,7 @@ tile_overlap=128
 
 # --prompt "A joyful corgi runs across a green lawn, bright daylight, soft focus, lively and playful." \
 # --prompt "A serene snowy forest reflects in a calm river beneath a pastel winter sunset sky." \
+# --prompt "A evil man with a sinister smile." \
 
 python tools/run_varestorer.py \
 --cfg ${cfg} \
@@ -48,7 +49,7 @@ python tools/run_varestorer.py \
 --text_encoder_ckpt ${text_encoder_ckpt} \
 --text_channels ${text_channels} \
 --apply_spatial_patchify ${apply_spatial_patchify} \
---prompt "A joyful corgi runs across a green lawn, bright daylight, soft focus, lively and playful." \
+--prompt "A evil man with a sinister smile." \
 --seed 1 \
 --lq_img_path ${input_path} \
 --save_file ${output_path} \
